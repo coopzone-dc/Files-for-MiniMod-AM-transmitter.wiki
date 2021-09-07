@@ -1,7 +1,9 @@
 Welcome to the Files-for-MiniMod-AM-transmitter wiki!
 
-The first possible step is to assemble enough of the board to test the oscillator, for example:
-L1, C3, C1, R1, D1, Q1, C5, C4, R1
+The first possible step is to assemble enough of the board to test the oscillator.
+
+For example:
+L1, C3, C1, R1, D1, Q1, C5, C4, R1 (you don't need the IC Socket, i just did not have a photo without it!)
 
 <img src="https://github.com/coopzone-dc/Files-for-MiniMod-AM-transmitter/blob/main/pics/IMG_3898.JPG" alt="Testing oscillator" width="500" height="600">
 
