@@ -13,5 +13,13 @@ Then connect the power and connect a Scope to the output of the BF256 Source pin
 
 
 <img src="https://github.com/coopzone-dc/Files-for-MiniMod-AM-transmitter/blob/main/pics/IMG_3899.JPG" alt="Testing oscillator" width="500" height="600">
+<br>
+
+You can adjust L1 to get around the 300M mark on MW band at about 1MHZ, as shown on the oscilloscope bellow:
+<br>
+
+<img src="https://github.com/coopzone-dc/Files-for-MiniMod-AM-transmitter/blob/main/pics/IMG_3900.JPG" alt="Testing oscillator" width="500" height="600">
+<br>
+
 
 
