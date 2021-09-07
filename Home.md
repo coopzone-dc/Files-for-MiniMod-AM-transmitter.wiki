@@ -6,5 +6,12 @@ For example:
 L1, C3, C1, R1, D1, Q1, C5, C4, R1 (you don't need the IC Socket, i just did not have a photo without it!)
 
 <img src="https://github.com/coopzone-dc/Files-for-MiniMod-AM-transmitter/blob/main/pics/IMG_3898.JPG" alt="Testing oscillator" width="500" height="600">
+<br>
 
 Then connect the power and connect a Scope to the output of the BF256 Source pin (C2)
+<br>
+
+
+<img src="https://github.com/coopzone-dc/Files-for-MiniMod-AM-transmitter/blob/main/pics/IMG_3899.JPG" alt="Testing oscillator" width="500" height="600">
+
+
