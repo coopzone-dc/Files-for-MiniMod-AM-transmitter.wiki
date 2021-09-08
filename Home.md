@@ -22,7 +22,7 @@ You can adjust L1 to get around the 300M mark on MW band at about 1MHZ, as shown
 <br>
 
 
-You can see above the unadjusted coil, by default, produces a frequency very near to 1mhz anyway 1.070mhz
+You can see above the unadjusted coil, by default with a 270pf capacitor, produces a frequency very near to 1mhz anyway 1.070mhz
 
 
 More to follow soon.....
